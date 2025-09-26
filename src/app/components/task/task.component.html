@@ -1,0 +1,25 @@
+<div class="container">
+  <div class="row mt-5" *ngIf="!userIsSelected">
+    <p>Select a staff to view their tasks.</p>
+  </div>
+  
+  <div class="row mt-5" *ngIf="userIsSelected && !hasTask">
+    <p>Staff does not currently have any assigned task.</p>
+  </div>
+
+  <div class="row mt-5" *ngIf="userIsSelected && hasTask">
+    <div class="card text-dark mb-3 col-5" *ngFor="let task of tasks">
+      <div class="card-header text-white" [class]="task.importance">Importance:
+        {{ task.importance }}
+      </div>
+      <div class="card-body">
+        <h5 class="card-title">
+          {{ task.title }}
+        </h5>
+        <p class="card-text">
+          {{ task.taskContent }}
+        </p>
+      </div>
+    </div>
+  </div>
+</div>

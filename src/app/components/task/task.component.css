@@ -1,0 +1,14 @@
+.container .row {
+  display: flex;
+  justify-content: space-around;
+}
+
+.container .high {
+  background-color: red;
+}
+.container .medium {
+  background-color: orange;
+}
+.container .low {
+  background-color: yellow;
+}

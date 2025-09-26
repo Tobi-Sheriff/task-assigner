@@ -1,0 +1,64 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "firstname": "Barakat",
+      "lastname": "Peter",
+      "field": "Frontend",
+      "position": "Intern"
+    },
+    {
+      "id": 2,
+      "firstname": "Melody",
+      "lastname": "Paul",
+      "field": "Mobile",
+      "position": "Intern"
+    },
+    {
+      "id": 3,
+      "firstname": "Chuks",
+      "lastname": "David",
+      "field": "IT Support",
+      "position": "Intern"
+    },
+    {
+      "id": 4,
+      "firstname": "John",
+      "lastname": "Doe",
+      "field": "Frontend",
+      "position": "Intern"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "1",
+      "assignedTo": "Barakat",
+      "title": "background",
+      "taskContent": "Up and down the road so high, like a diamond in the sky!",
+      "importance": "medium",
+      "deadline": "2025-02-24T09:06:51.124Z",
+      "completed": false
+    },
+    {
+      "id": "2",
+      "assignedTo": "Barakat",
+      "title": "Checking",
+      "taskContent": "Times two",
+      "importance": "high",
+      "deadline": "2025-02-24T09:06:51.124Z",
+      "completed": false
+    },
+    {
+      "id": "3",
+      "assignedTo": "Melody",
+      "title": "Fronter",
+      "taskContent": "Just some random text i need to show",
+      "importance": "low",
+      "deadline": "2025-02-24T09:06:51.124Z",
+      "completed": false
+    }
+  ],
+  "profile": {
+    "name": "typicode"
+  }
+}

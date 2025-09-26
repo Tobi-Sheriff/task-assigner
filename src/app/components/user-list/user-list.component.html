@@ -1,0 +1,13 @@
+<div class="card">
+  <mat-toolbar color="primary" class=" card-header">
+    <span>Staff List </span>
+    <mat-icon matBadge="{{ users.length }}" matBadgeColor="accent">group</mat-icon>
+  </mat-toolbar>
+  <ul class="list-group list-group-flush">
+    <li class="list-group-item py-1 px-3" *ngFor="let user of users">
+      <button class="btn" (click)="onClickUser(user)">
+        {{ user.firstname }}
+      </button>
+    </li>
+  </ul>
+</div>
